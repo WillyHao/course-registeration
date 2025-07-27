@@ -1,9 +1,1 @@
-3,4,5
-2,3,4
-22,33,44
-22,335,44
-2,3,4
-1,2,3
-2,3,66
-Student ID: 24008864 | Student Name: Phan Jin Hao | Contact Number: 1641060609
-Student ID: 24009988 | Student Name: Testing | Contact Number: 1641022334
+
